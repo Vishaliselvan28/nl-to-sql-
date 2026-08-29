@@ -6,7 +6,8 @@ import plotly.express as px
 
 # ---------- CONFIG ----------
 # Paste your Gemini API key between the quotes below
-GEMINI_API_KEY = "Create Your API here=os.environ.get(...)"
+import streamlit as st
+GEMINI_API_KEY = st.secrets["GEMINI_API_KEY"]
 
 genai.configure(api_key=GEMINI_API_KEY)
 model = genai.GenerativeModel('gemini-3.6-flash')
